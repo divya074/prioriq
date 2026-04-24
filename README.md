@@ -1,7 +1,6 @@
 
-PriorIQ — smart prior exam relevance
+# PriorIQ — smart prior exam relevance
 
-# Relevant Priors API
 
 Predicts whether prior radiology exams are relevant to a current examination.
 
